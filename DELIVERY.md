@@ -19,7 +19,8 @@ large binaries out of GitHub storage.
 3. If a final file is needed for the repo to be useful, commit only a small text
    pointer noting its filename on MEGA — never the binary itself.
 
-## Caution
+## Retention
 
-The MEGA sync is a mirror (`rclone sync`). Deleting a file from
-`~/cloud/deliverables/` also deletes it from MEGA on the next cycle.
+MEGA is accumulate-only (`rclone copy`). Deleting a file from
+`~/cloud/deliverables/` does **not** remove it from MEGA — uploaded files stay
+there until deleted from MEGA explicitly.
