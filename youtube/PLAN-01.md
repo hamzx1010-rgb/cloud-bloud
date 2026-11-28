@@ -1,136 +1,135 @@
-# خطة Shorts — الدفعة 01
+# Shorts Plan — Batch 01
 
-الأسلوب: MagnatesMedia (سينما وثائقية) + Brew (غموض/إنترنت). اللغة: عربية.
-المدة المستهدفة: 50–60 ثانية، عمودي 9:16. كل فكرة = فيديو واحد منفصل.
+Style: MagnatesMedia (cinematic documentary) + Brew (mystery/internet). Language: English.
+Target: 40–60 seconds, vertical 9:16. One idea per video.
 
-> تنبيه تحريري: الأرقام والتواريخ أدناه أُخذت من عناوين/بيانات عامة وتحتاج تحقّقاً نهائياً من مصدر موثّق قبل النشر.
+> Editorial note: numbers and dates below are drawn from public titles/data and need a final fact-check before publishing.
 
 ---
 
-## 1) روكفلر: أول ملياردير في التاريخ
+## 1) Rockefeller: The World's First Billionaire
 
-**العنوان:** "بدأ من الصفر… وأصبح أول ملياردير في التاريخ"
-**بدائل:** "كيف صار روكفلر أغنى رجل في العالم؟" / "الرجل الذي اخترع المليار" / "قصة أول ملياردير… في 60 ثانية"
-**الهاشات:** #روكفلر #أغنى_رجل #وثائقي #قصة #Shorts
-**الوصف:** من بائع زيت صغير إلى أول ملياردير في التاريخ. قصة في 60 ثانية.
-**الثامبنيل:** صورة ظلية لرجل في بداية القرن العشرين + رقم "1" ضخم بلون برتقالي.
+**Title:** "He Started With Nothing — Then Became the First Billionaire"
+**Alternatives:** "How Rockefeller Became the Richest Man Alive" / "The Man Who Invented the Billionaire" / "The First Billionaire, in 60 Seconds"
+**Hashtags:** #rockefeller #billionaire #documentary #history #Shorts
+**Description:** From oil trader to the world's first billionaire. The story in under a minute.
+**Thumbnail:** Silhouetted early-1900s figure + a giant orange "1".
 
-| ثانية | بصري | نص على الشاشة | صوت | مونتاج |
+| Sec | Visual | On-screen text | Audio | Edit note |
 |---|---|---|---|---|
-| 0–3 | وجه/ظل درامي، إضاءة منخفضة | **أول ملياردير** | "قبل أن يوجد الملياردير… كان هناك روكفلر" | قطع سريع + hit |
-| 3–12 | صور أرشيفية لمدينة نيويورك قديمة | بدأ من الصفر | "بدأ بلا شيء، في مدينة لا تتوقف" | Ken Burns بطيء |
-| 12–25 | زيت، مصابيح، خريطة | البترول | "ثم وجد شيئاً غيّر كل شيء: النفط" | zoom على التفاصيل |
-| 25–38 | وثائق/أرقام متحركة | 1870 → 1911 | "شركة واحدة… ثم احتكار… ثم تفكّك" | عدّاد زمني |
-| 38–50 | تراجع كاميرا عن مبنى ضخم | لم يكن المال هو الهدف | "كان يشتري المدارس والمستشفيات" | موسيقى تهدأ |
-| 50–58 | ظل يختفي في الظلام | **ابدأ من الصفر؟** | "ابدأ من الصفر… وابنِ شيئاً يعيش بعدك" | لوب للبداية |
-| 58–60 | شاشة سوداء + سؤال | الجزء التالي؟ | CTA قصير | نهاية لوب |
+| 0–3 | Dramatic close-up silhouette, low key | **THE FIRST BILLIONAIRE** | "Before billionaires existed, there was one man who became the first." | Hard cut + hit |
+| 3–12 | Old New York archive street | HE STARTED WITH NOTHING | "John D. Rockefeller began with nothing in a city that never stopped." | Slow push-in |
+| 12–25 | Oil lamps, barrels, map | THEN HE FOUND OIL | "Then he found the thing that changed everything: oil." | Zoom on detail |
+| 25–38 | Documents, animated figures | ONE COMPANY. THEN A MONOPOLY. | "One company grew into a monopoly across American refining." | Timecode |
+| 38–50 | Building, camera pulls back | 1911: BROKEN APART | "In 1911 the government broke it apart — but the fortune stayed." | Music softens |
+| 50–60 | Silhouette fades into dark | BUILD WHAT OUTLIVES YOU | "He gave away more than he kept. His name still lives in the schools he built." | Loop ending |
 
-**Shot list:** ظل درامي · أرشيف نيويورك · مصباح زيت · خريطة · وثيقة مكتوبة · مبنى جامعي.
-**مصادر مجانية:** Wikimedia Commons (أرشيف عام) · Pixabay/Pexels (B-roll) · YouTube Audio Library (موسيقى).
-**لماذا يشتغل:** رقم قياسي في أول كلمة + تحوّل من الصفر إلى القمة = فضول + انعطافة في المنتصف.
+**Shot list:** silhouette · old New York · oil lamp · barrels · map · document · university building.
+**Free sources:** Wikimedia Commons (public domain) · Pixabay/Pexels · generated score in `build_short.py`.
+**Why it works:** record-breaking number in the first words + rags-to-riches arc + mid-point turn.
 
 ---
 
-## 2) مخطوطة فويتش: الكتاب الذي لا يستطيع أحد قراءته
+## 2) The Voynich Manuscript: The Book Nobody Can Read
 
-**العنوان:** "بعد 600 سنة… لا أحد يعرف ما تقوله هذه المخطوطة"
-**بدائل:** "كتاب لم يفكّه أحد" / "أغرب كتاب في التاريخ" / "573 سنة من الغموض"
-**الهاشات:** #فويتش #غموض #ألغاز #تاريخ #Shorts
-**الوصف:** مخطوطة بخط لا يشبه أي لغة معروفة. هل هي شفرة أم شيء آخر؟
-**الثامبنيل:** صفحة مخطوطة غامضة + علامة استفهام حمراء ضخمة.
+**Title:** "600 Years Later, Nobody Can Read This Book"
+**Alternatives:** "The Book No One Has Deciphered" / "The Strangest Book in History" / "573 Years of Mystery"
+**Hashtags:** #voynich #mystery #history #unexplained #Shorts
+**Description:** A manuscript written in a script that matches no known language. Code, or something else?
+**Thumbnail:** Strange manuscript page + giant red question mark.
 
-| ثانية | بصري | نص على الشاشة | صوت | مونتاج |
+| Sec | Visual | On-screen text | Audio | Edit note |
 |---|---|---|---|---|
-| 0–3 | صفحة المخطوطة تكبير بطيء | **لا أحد يقرأها** | "كتاب عمره 600 سنة… ولا أحد يعرف ما يقول" | hit |
-| 3–12 | خزانة/مكتبة قديمة | 1912 | "اشتراها رجل في القرن الماضي… ولم يفكّها" | قطع |
-| 12–28 | رموز ورسومات غريبة | لغة؟ شفرة؟ | "الخط ليس عربياً ولا لاتينياً ولا صينياً" | ومضات سريعة |
-| 28–42 | محاولات فكّ على الورق | فشل… فشل… فشل | "كل محاولات فكّ الشفرة فشلت" | عدّاد |
-| 42–54 | وميض abstrait + سؤال | ما الذي تخفيه؟ | "ربما لا تكون شفرة على الإطلاق" | turning point |
-| 54–60 | عودة للصفحة | **اقرأها أنت؟** | CTA | لوب |
+| 0–3 | Slow push-in on manuscript page | **NOBODY CAN READ IT** | "A 600-year-old book that no one can read." | Hit |
+| 3–12 | Old library, vault | 1912 | "A collector bought it over a century ago and could not decode it." | Hard cut |
+| 12–28 | Unfamiliar script and diagrams | LANGUAGE? CODE? | "The script is not Arabic, Latin, or Chinese." | Rapid flashes |
+| 28–42 | Failed decryption notes | FAIL. FAIL. FAIL. | "Every attempt to crack the code has failed." | Counter |
+| 42–54 | Abstract flicker | WHAT IS IT HIDING? | "Maybe it isn't a code at all." | Turn |
+| 54–60 | Back to the page | **CAN YOU READ IT?** | CTA | Loop |
 
-**Shot list:** صفحة مخطوطة · مكتبة · دفتر ملاحظات · رموز · وميض تجريدي.
-**مصادر:** Wikimedia Commons (صور المخطوطة متاحة عاماً) · Pixabay · YouTube Audio Library.
-**لماذا يشتغل:** "لا أحد يعرف" = أعلى مستوى فضول + انعطافة في 42s تمنع النزيف.
+**Shot list:** manuscript page · library · notebook · symbols · abstract flicker.
+**Free sources:** Wikimedia Commons (manuscript images are public domain) · generated score.
+**Why it works:** "nobody knows" is maximum curiosity + a turn at 42s prevents drop-off.
 
 ---
 
-## 3) السفينة الشبح التي ظلّت تبحر 154 سنة
+## 3) The Ghost Ship That Was Still Sailing 154 Years Later
 
-**العنوان:** "مرّت 154 سنة… وما زالوا يبحثون عن السفينة"
-**بدائل:** "سفينة اختفت ولم يعد أحد يعرف أين" / "لغز البحر الذي لم يُحل" / "كل من كان على متنها اختفى"
-**الهاشات:** #سفينة_شبح #غموض #بحر #لغز #Shorts
-**الوصف:** سفينة وُجدت بلا طاقم. أين ذهب الجميع؟
-**الثامبنيل:** سفينة في ضباب كثيف + كلمة "مختفية" بالأحمر.
+**Title:** "154 Years On, They're Still Looking for This Ship"
+**Alternatives:** "A Ship Vanished — And Everyone Aboard Was Gone" / "The Sea Mystery Nobody Solved" / "Everyone on Board Disappeared"
+**Hashtags:** #ghostship #mystery #ocean #unexplained #Shorts
+**Description:** A ship was found with everything in place — except its crew.
+**Thumbnail:** Ship in dense fog + "MISSING" in red.
 
-| ثانية | بصري | نص على الشاشة | صوت | مونتاج |
+| Sec | Visual | On-screen text | Audio | Edit note |
 |---|---|---|---|---|
-| 0–3 | سفينة في الضباب | **اختفت كلها** | "سفينة وُجدت… والطاقم لم يكن على متنها" | hit |
-| 3–14 | بحر هائل،خرائط قديمة | 1872 | "القصة بدأت في القرن التاسع عشر" | Ken Burns |
-| 14–30 | أشرعة/حبال تتحرك | لا أحد فيها | "كل شيء كان في مكانه… إلا الناس" | zoom |
-| 30–44 | نظريات على شاشة | نظريات… | "إعصار؟ غاز؟ أم شيء آخر؟" | ومضات |
-| 44–55 | ضباب يبتلع السفينة | الحقيقة؟ | "بعد 154 سنة… ما زلنا نبحث" | تهدئة |
-| 55–60 | سؤال على شاشة سوداء | أين ذهبوا؟ | CTA | لوب |
+| 0–3 | Ship in fog | **EVERYONE VANISHED** | "A ship was found. Its crew was not on board." | Hit |
+| 3–14 | Open sea, old sea chart | 1872 | "The story began in the nineteenth century." | Ken Burns |
+| 14–30 | Sails, rigging, empty deck | NO ONE ABOARD | "Everything was where it should be — except the people." | Zoom |
+| 30–44 | Theories on screen | THEORIES... | "A storm? Gas? Something else?" | Rapid flashes |
+| 44–55 | Fog swallows the ship | THE TRUTH? | "After 154 years, we are still looking." | Slow down |
+| 55–60 | Question on black | WHERE DID THEY GO? | CTA | Loop |
 
-**Shot list:** سفينة قديمة · ضباب · خريطة بحرية · حبال · أوراق نظريات.
-**مصادر:** Pixabay/Pexels (بحر/ضباب) · Wikimedia Commons · YouTube Audio Library.
-**لماذا يشتغل:** صورة قوية في أول ثانية + لغز بلا حل = تعليقات كثيرة.
+**Shot list:** old ship · fog · sea chart · rigging · theory notes.
+**Free sources:** Pixabay/Pexels (sea/fog) · Wikimedia Commons · generated score.
+**Why it works:** strong image in second one + unresolved mystery drives comments.
 
 ---
 
-## 4)روانوك: المستوطنة التي اختفت بالكامل
+## 4) Roanoke: The Colony That Disappeared
 
-**العنوان:** "435 سنة… وما زالوا لا يعرفون أين ذهبوا"
-**بدائل:** "قرية كاملة اختفت" / "كلمة واحدة كُتبت على شجرة" / "لغز أمريكا الأقدم"
-**الهاشات:** #روانوك #غموض #تاريخ #لغز #Shorts
-**الوصف:** 100 شخص اختفوا دون أثر. كل ما تركوه كان كلمة واحدة.
-**الثامبنيل:** غابة كثيفة + كلمة "CROATOAN" بخط عريض.
+**Title:** "435 Years Later, Nobody Knows Where They Went"
+**Alternatives:** "An Entire Village Vanished" / "One Word Was Carved Into a Tree" / "America's Oldest Mystery"
+**Hashtags:** #roanoke #mystery #history #unexplained #Shorts
+**Description:** Over a hundred settlers vanished without a trace. All they left was one word.
+**Thumbnail:** Dense forest + the word "CROATOAN" in heavy type.
 
-| ثانية | بصري | نص على الشاشة | صوت | مونتاج |
+| Sec | Visual | On-screen text | Audio | Edit note |
 |---|---|---|---|---|
-| 0–3 | غابة، ظل بين الأشجار | **اختفوا جميعاً** | "قرية كاملة… اختفت في ليلة واحدة" | hit |
-| 3–14 | خريطة ساحل أمريكا | 1587 | "وصلوا إلى جزيرة صغيرة… واختفوا" | خريطة متحركة |
-| 14–30 | منازل خشبية، أرشيف | لا أثر | "لا جثث، لا قتال، لا رسائل" | قطع سريع |
-| 30–44 | شجرة نقش عليها اسم | CROATOAN | "إلا كلمة واحدة كُتبت على شجرة" | zoom بطيء |
-| 44–55 | أفق غائم | أين؟ | "ربما انتقلوا… ربما لم يفعلوا" | تهدئة |
-| 55–60 | سؤال | **أنت رأيك؟** | CTA | لوب |
+| 0–3 | Forest, shadow between trees | **THEY ALL VANISHED** | "An entire colony disappeared in a single night." | Hit |
+| 3–14 | Map of the American coast | 1587 | "They reached a small island — and then were gone." | Animated map |
+| 14–30 | Wooden houses, archive art | NO TRACE | "No bodies. No fight. No messages." | Fast cuts |
+| 30–44 | Carving on a tree | CROATOAN | "Except one word carved into a tree." | Slow zoom |
+| 44–55 | Foggy horizon | WHERE? | "Maybe they moved. Maybe they never left." | Slow down |
+| 55–60 | Question card | **WHAT'S YOUR THEORY?** | CTA | Loop |
 
-**Shot list:** غابة · خريطة قديمة · أكواخ خشبية · نقش على شجرة · أفق ضبابي.
-**مصادر:** Wikimedia Commons · Pixabay · YouTube Audio Library.
-**لماذا يشتغل:** "اختفت قرية كاملة" صدمة سهلة الفهم + كلمة غامضة تخلق نقاشاً.
+**Shot list:** forest · old map · wooden huts · tree carving · foggy horizon.
+**Free sources:** Wikimedia Commons · Pixabay · generated score.
+**Why it works:** simple shock ("whole village gone") + one cryptic clue sparks debate.
 
 ---
 
-## 5) كيف انتهى وباء 1918؟
+## 5) How Did the 1918 Pandemic End?
 
-**العنوان:** "بعد 100 سنة… اكتشفوا كيف انتهى وباء 1918"
-**بدائل:** "الوباء الذي قتل الملايين" / "كيف توقف فجأة؟" / "السر الذي لم يُروَ"
-**الهاشات:** #تاريخ #وباء #وثائقي #غموض #Shorts
-**الوصف:** مرض انتشر في كل أنحاء العالم… ثم توقف فجأة.
-**الثامبنيل:** صورة أرشيفية لأطباء 1918 + رقم ضخم.
+**Title:** "100 Years Later, We Know How the 1918 Pandemic Ended"
+**Alternatives:** "The Pandemic That Killed Millions" / "Why Did It Stop So Suddenly?" / "The Untold Ending"
+**Hashtags:** #history #pandemic #documentary #mystery #Shorts
+**Description:** It spread across the world — then stopped almost overnight.
+**Thumbnail:** 1918 archive photo of masked doctors + large year.
 
-| ثانية | بصري | نص على الشاشة | صوت | مونتاج |
+| Sec | Visual | On-screen text | Audio | Edit note |
 |---|---|---|---|---|
-| 0–3 | أرشيف أسود وأبيض | **توقف فجأة** | "وباء قتل الملايين… ثم توقف" | hit |
-| 3–14 | مدينة فارغة، أقنعة | 1918 | "المدن صمتت… والمستشفيات امتلأت" | Ken Burns |
-| 14–30 | خرائط انتشار | في 3 موجات | "جاء في ثلاث موجات… وكل موجة أسوأ" | عدّاد |
-| 30–44 | أطباء/مختبر | المناعة | "الناس الذين أصيبوا أولاً… نجوا" | zoom |
-| 44–55 | شمس فوق مدينة | الحقيقة | "ربما المناعة هي ما أوقفته" | تهدئة |
-| 55–60 | سؤال | هل تعرف؟ | CTA | لوب |
+| 0–3 | Black-and-white archive | **IT STOPPED SUDDENLY** | "A pandemic killed millions — then it stopped." | Hit |
+| 3–14 | Empty city, masks | 1918 | "Cities went quiet. Hospitals filled up." | Ken Burns |
+| 14–30 | Spread maps | THREE WAVES | "It came in three waves, each one worse." | Counter |
+| 30–44 | Doctors, lab | IMMUNITY | "The people infected first had survived." | Zoom |
+| 44–55 | Sun over a city | THE ANSWER | "Immunity may be what ended it." | Slow down |
+| 55–60 | Question card | DID YOU KNOW? | CTA | Loop |
 
-**Shot list:** أرشيف 1918 · أقنعة · خريطة انتشار · مختبر · شمس/مدينة.
-**مصادر:** Wikimedia Commons (صور مملوكة للعموم) · YouTube Audio Library.
-**لماذا يشتغل:** موضوع مألوف بعد 2020 + إجابة في النهاية = إغلاق مُرضي.
+**Shot list:** 1918 archive · masks · spread map · laboratory · sunlit city.
+**Free sources:** Wikimedia Commons (public domain) · generated score.
+**Why it works:** familiar topic + a clear answer at the end = satisfying payoff.
 
 ---
 
-## جدول الأسبوع (اختر ما تُنفّذه)
+## Weekly batch
 
-| اليوم | الفيديو | الحالة |
+| Day | Video | Status |
 |---|---|---|
-| السبت | 1 — روكفلر | جاهز للتنفيذ |
-| الأحد | 2 — فويتش | جاهز |
-| الاثنين | 3 — السفينة الشبح | جاهز |
-| الثلاثاء | 4 — روانوك | جاهز |
-| الأربعاء | 5 — وباء 1918 | جاهز |
+| Saturday | 1 — Rockefeller | **MP4 READY** |
+| Sunday | 2 — Voynich | Planned |
+| Monday | 3 — Ghost ship | Planned |
+| Tuesday | 4 — Roanoke | Planned |
+| Wednesday | 5 — 1918 pandemic | Planned |
 
-أنا أجهّز ملفات الفيديو، وأنت ترفعها فقط.
+I produce the files; you only upload them.

@@ -1,77 +1,81 @@
-# دليل الأسلوب — Shorts
+# Style Guide — Shorts
 
-**الهدف:** أسلوب قناة واحدة يجمع بين السينما الوثائقية (MagnatesMedia) والغموض الجنائي/الإنترنت (Brew)، مُكيَّف لـ Shorts عمودية.
+**Goal:** one repeatable style combining cinematic documentary (MagnatesMedia) with true-crime / internet-mystery (Brew), adapted for vertical Shorts.
 
-## ما الذي بُني عليه هذا الدليل (مصداقية)
+## Sources and confidence
 
-- ✅ **مُشاهدة مباشرة:** لا أستطيع مشاهدة الفيديو أو استخراج إطارات منه في هذه البيئة (لا `yt-dlp` / `ffmpeg`، ولا أداة transcript متصلة).
-- ✅ **بيانات عامة مؤكدة:** الرابط `youtu.be/fNh_GyRbJDA` يعود للفيديو **"Rockefeller: The World's First Billionaire"** من قناة **MagnatesMedia**. قناة **Brew** (@brew) ~2.8–2.9M مشترك، نيش True Crime & Mysteries، 339 فيديو، متوسط ~32–39 دقيقة، و**0% Shorts**.
-- ⚠️ **مُستنتج (inference):** تفاصيل الإيقاع والألوان والصوت مبنية على تحليلات عامة منشورة لهذه القنوات وأساليبها، لا على فحص إطار بإطار. راجعها مع أول فيديو فعلي قبل اعتمادها نهائياً.
+- ✅ **Direct viewing:** not available in this environment (no `yt-dlp`/`ffmpeg` at analysis time, no connected transcript tool).
+- ✅ **Verified public data:** the link `youtu.be/fNh_GyRbJDA` is **"Rockefeller: The World's First Billionaire"** from **MagnatesMedia**. **Brew** (@brew) has ~2.8–2.9M subscribers, True Crime & Mysteries, 339 videos, ~32–39 min average, and **0% Shorts**.
+- ⚠️ **Inferred:** pacing, colour and sound details come from published analyses of these channels, not frame-by-frame inspection. Revisit after the first real upload.
 
-## الهوية
+## Identity
 
-- **بدون وجه (faceless):** راوٍ صوتي فقط + أرشيف/صور/رسوم متحركة/لقطات مولّدة.
-- **الإحساس:** وثائقي سينمائي، داكن، "حقيقة صادمة تم حلّها".
-- **الجمهور المستهدف:** 18–34، مهتم بالألغاز والجريمة والتاريخ والإنترنت، US/UK/CA + جمهور عربي عند النسخ العربية.
+- **Faceless:** voiceover only + archive imagery, screenshots, documents, generated B-roll.
+- **Feel:** dark, cinematic documentary; "shocking truth finally solved."
+- **Audience:** 18–34, mystery/true-crime/history/internet culture, US/UK/CA first.
 
-## الـ Hook (أول 1–3 ثوانٍ) — قاعدة ذهبية
+## Hook (first 1–3 seconds) — golden rule
 
-1. ابدأ بـ **النتيجة الصادمة أو الرقم**، لا بمقدمة ولا بشعار قناة.
-2. أمثلة:
-   - "هذا الرجل كان أول ملياردير في التاريخ… وبدأ من الصفر."
-   - "بعد 67 سنة… اكتشفوا الحقيقة."
-   - "الإنترنت وجد القاتل قبل الشرطة."
-3. أول كلمة تظهر على الشاشة هي الكلمة الأقوى، بحجم كبير جداً.
-4. **لا:** "أهلاً بكم"، "في هذا الفيديو"، مقدمة موسيقية طويلة.
+1. Open with the **shocking result or number**, never an intro or logo.
+2. Examples:
+   - "Before billionaires existed, there was one man who became the first."
+   - "After 67 years, they finally found the truth."
+   - "The internet found the killer before the police did."
+3. The strongest word appears on screen first, very large.
+4. **Never:** "welcome back", "in this video", long musical intro.
 
-## البنية (لـ 40–60 ثانية)
+## Structure (40–60 seconds)
 
-| PART | الزمن | الوظيفة |
+| Part | Time | Job |
 |---|---|---|
-| Hook | 0–3s | صدمة/رقم + سؤال مفتوح |
-| Rewind | 3–12s | "القصة بدأت هنا…" – سياق سريع |
-| Clues | 12–35s | 2–3 أدلة، كل دلة ترفع التوتر |
-| Turn | 35–48s | انعطافة / اكتشاف مفاجئ |
-| Payoff | 48–56s | الحل أو الحقيقة |
-| CTA + loop | 56–60s | "الجزء التالي…" + نهاية تعيد للبداية |
+| Hook | 0–3s | shock / number + open question |
+| Rewind | 3–12s | "it started here..." fast context |
+| Clues | 12–35s | 2–3 clues, tension rising |
+| Turn | 35–48s | twist / discovery |
+| Payoff | 48–56s | answer |
+| CTA + loop | 56–60s | "next part..." + loop back |
 
-## الإيقاع والمونتاج
+## Pacing and edit
 
-- قطع كل **1.5–2.5 ثانية**، وفي الـ hook كل **0.8–1.2 ثانية**.
-- تكبير بطيء ( Ken Burns ) على الصور + ومضة قصيرة لكل دليل.
-- انتقالات: **hard cut** بشكل أساسي، مع flash/zoom عند الاكتشاف. لا انتقالات باهظة.
-- إيقاع الموسيقى يزداد تدريجياً ثم **hit** عند الـ Turn.
+- Cut every **1.5–2.5s**; in the hook every **0.8–1.2s**.
+- Slow push-in (Ken Burns) on stills + a flash on each clue.
+- Mostly **hard cuts**, with flash/zoom on the reveal.
+- Music rises gradually, then a **hit** at the turn.
 
-## النصوص على الشاشة
+## On-screen text
 
-- خط عريض sans (مثلاً Anton / Montserrat Black)، أبيض مع ظل أسود خفيف.
-- **2–4 كلمات كحد أقصى** لكل شاشة، في الثلث السفلي أو المنتصف.
-- تلوين كلمة واحدة بلون التوقيع (أحمر/برتقالي) لتسليط الضوء.
-- الترجمة الكاملة (captions) مدفوعة في الأسفل، متزامنة مع الصوت.
+- Heavy sans font (e.g. DejaVu Sans Bold / Anton), white with soft black shadow.
+- **2–4 words max** per screen, lower third or centre.
+- Highlight one word in the signature colour (orange/red).
+- Full captions burned in at the bottom, synced to voice.
 
-## اللون والصورة
+## Colour and image
 
-- لوحة: **داكن + تيل/برتقالي** (teal & orange)، تشبُع منخفض، حبيبات خفيفة (grain)، vignette.
-- إضاءة منخفضة، تباين عالٍ، إحساس "أرشيف قديم" في مقاطع الماضي.
+- Palette: **dark + teal/orange**, low saturation, light grain, vignette.
+- Low-key lighting, high contrast, "old archive" look for past scenes.
 
-## الصوت
+## Audio
 
-- راوٍ هادئ، جاد، ببطء محسوب؛ جمل قصيرة.
-- موسيقى: drone سينمائي + توتر متصاعد + hit عند الكشف.
-- مؤثرات خفيفة: click للدليل، whoosh للانتقال، low boom للصدمة.
-- **مصادر مرخّصة فقط** (royalty-free / public domain). لا موسيقى محمية.
+- Calm, serious narrator; short sentences.
+- Music: cinematic drone + rising tension + hit at reveal.
+- Light SFX: click for a clue, whoosh for a transition, low boom for shock.
+- **Licensed sources only** (royalty-free / public domain). No protected music.
 
-## عناصر التوقيع (Signature) — تتكرر دائماً
+## Signature elements (repeat every time)
 
-1. عنوان بصيغة: **"After [X Years]…"** أو **"How [The Internet/Reddit] [Caught/Knew]…"**.
-2. مربّعات ████ فوق الأسماء الحساسة (redaction).
-3. لقطة "document close-up" مع تكبير على سطر واحد.
-4. عدّاد زمني صغير أعلى الشاشة في قصص "minute by minute".
-5. نهاية لوب: آخر جملة تعيد للكلمة الأولى في الـ hook.
+1. Title formula: **"After [X Years]..."** or **"How [The Internet/Reddit] [Caught/Knew]..."**.
+2. ████ redaction blocks over sensitive names.
+3. Document close-up with a zoom onto one line.
+4. Small timecode in "minute by minute" stories.
+5. Loop ending: last sentence leads back to the hook's first word.
 
-## قواعد السلامة والحقوق (غير قابلة للتفاوض)
+## Safety and rights (non-negotiable)
 
-- لا تصوير وقائع مأساوية حقيقية بصورة مُولّدة (ضحايا/قاتلون/أحداث إطلاق نار). استخدم تجريداً بصرياً: ظلال، وثائق، خرائط، أرشيف عام.
-- لا ادّعاء أن لقطات الذكاء الاصطناعي هي لقطات حقيقية؛ أضف إفصاح AI عند الحاجة وفق سياسة YouTube.
-- تجنّب أسماء ضحايا حقيقيين في عناوين مثيرة؛ ركّز على اللغز لا على الدمار.
-- تحقّق من الحقائق قبل النشر؛ أي رقم أو تاريخ في السكربت يجب أن يكون من مصدر عام موثّق.
+- Do not generate fake footage of real victims/perpetrators or real violent events; use abstract visuals, documents, maps, public-domain archive.
+- Never present AI-generated footage as real; add an AI disclosure where required by YouTube policy.
+- Avoid sensational titles naming real victims; focus on the mystery.
+- Fact-check every number and date before publishing.
+
+## Production pipeline (no paid API)
+
+`youtube/build_short.py` assembles a Short from Wikimedia Commons images (public domain), `edge-tts` narration, a generated ambient score, and ffmpeg (zoom, colour grade, grain, vignette, captions, audio mix). Output: 720×1280, 30fps H.264/AAC MP4 into `~/cloud/deliverables/youtube/`.
