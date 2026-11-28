@@ -1,0 +1,41 @@
+# Final artifacts live on MEGA, not in GitHub. See DELIVERY.md.
+
+# Video / audio
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.m4v
+*.mp3
+*.wav
+*.flac
+
+# Archives / installers / binaries
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+*.iso
+*.exe
+*.msi
+*.dmg
+*.app
+*.apk
+
+# Built website / game output
+dist/
+build/
+out/
+release/
+releases/
+
+# Dependencies, caches, OS cruft (never commit)
+node_modules/
+__pycache__/
+.venv/
+venv/
+*.pyc
+.DS_Store
